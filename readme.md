@@ -58,7 +58,7 @@ No third-party Python packages are required.
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/genbadar/laptop_diagnostics.git
 cd laptop-diagnostics
 ```
 
