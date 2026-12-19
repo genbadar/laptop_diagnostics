@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Laptop Diagnostics Report</title>
+
+<style>
+
+:root {
+    --background: #f3f6fa;
+    --surface: #ffffff;
+    --primary: #142d4e;
+    --accent: #16a085;
+    --text: #263445;
+    --muted: #718096;
+    --border: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header {
+    background: var(--primary);
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    margin: 0 0 12px;
+    font-size: 27px;
+}
+
+.header p {
+    margin: 5px 0;
+    color: #d1dce9;
+    font-size: 14px;
+}
+
+.report-section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.section-number {
+    background: #e6f5f1;
+    color: #117b65;
+    padding: 8px 11px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    color: var(--primary);
+    font-size: 17px;
+    margin: 0;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th {
+    background: #edf2f7;
+    color: var(--primary);
+    text-align: left;
+    padding: 13px;
+    border: 1px solid var(--border);
+    white-space: nowrap;
+}
+
+td {
+    padding: 12px 13px;
+    border: 1px solid var(--border);
+    overflow-wrap: anywhere;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+tbody tr:hover {
+    background: #edf8f5;
+}
+
+.footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    padding: 25px;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .report-section {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .header {
+        background: var(--primary) !important;
+        print-color-adjust: exact;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+
+        <h1>Laptop Diagnostics Report</h1>
+
+        <p>Hardware and System Information</p>
+
+        <p>Generated: 2026-12-20 01:52:25</p>
+
+        <p>Report Sections: 14</p>
+
+    </header>
+
+    
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">01</span>
+                <h2>LAPTOP MANUFACTURER AND MODEL</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>Manufacturer</th><th>Model</th><th>Name</th><th>SystemType</th><th>SystemFamily</th><th>SystemSKUNumber</th><th>PCSystemType</th><th>NumberOfProcessors</th><th>NumberOfLogicalProcessors</th><th>TotalPhysicalMemory</th></tr></thead><tbody><tr><td>Dell Inc.</td><td>Inspiron 5537</td><td>WIN-POQEJC831SG</td><td>x64-based PC</td><td>00</td><td>Inspiron 5537</td><td>2</td><td>1</td><td>4</td><td>8300900352</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">02</span>
+                <h2>SYSTEM IDENTITY</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>Vendor</th><th>Name</th><th>Version</th><th>IdentifyingNumber</th><th>UUID</th></tr></thead><tbody><tr><td>Dell Inc.</td><td>Inspiron 5537</td><td>A04</td><td>48CTRX1</td><td>4C4C4544-0038-4310-8054-B4C04F525831</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">03</span>
+                <h2>PROCESSOR INFORMATION</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>Name</th><th>Manufacturer</th><th>ProcessorId</th><th>NumberOfCores</th><th>NumberOfLogicalProcessors</th><th>MaxClockSpeed</th><th>CurrentClockSpeed</th><th>L2CacheSize</th><th>L3CacheSize</th><th>AddressWidth</th><th>DataWidth</th></tr></thead><tbody><tr><td>Intel(R) Core(TM) i7-4500U CPU @ 1.80GHz</td><td>GenuineIntel</td><td>BFEBFBFF00040651</td><td>2</td><td>4</td><td>2401</td><td>2401</td><td>256</td><td>4096</td><td>64</td><td>64</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">04</span>
+                <h2>INSTALLED PHYSICAL MEMORY MODULES</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>DeviceLocator</th><th>BankLabel</th><th>Manufacturer</th><th>PartNumber</th><th>Capacity</th><th>Speed</th><th>ConfiguredClockSpeed</th><th>MemoryType</th><th>SMBIOSMemoryType</th><th>FormFactor</th></tr></thead><tbody><tr><td>JDIMM1</td><td></td><td>Unknown</td><td>HMT351S6EFR8A-PB  </td><td>4294967296</td><td>1600</td><td>1600</td><td>24</td><td>24</td><td>12</td></tr><tr><td>JDIMM2</td><td></td><td>Unknown</td><td>HMT351S6EFR8A-PB  </td><td>4294967296</td><td>1600</td><td>1600</td><td>24</td><td>24</td><td>12</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">05</span>
+                <h2>MEMORY SUMMARY</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>InstalledRAM_GB</th><th>TotalVisibleRAM_GB</th><th>AvailableRAM_GB</th><th>UsedRAM_GB</th></tr></thead><tbody><tr><td>7.73</td><td>7.73</td><td>4.02</td><td>3.71</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">06</span>
+                <h2>MOTHERBOARD INFORMATION</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>Manufacturer</th><th>Product</th><th>Version</th><th>SerialNumber</th></tr></thead><tbody><tr><td>Dell Inc.</td><td>0XFXDP</td><td>A00</td><td>.48CTRX1.CN129663AD0078.</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">07</span>
+                <h2>BIOS INFORMATION</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>Manufacturer</th><th>Name</th><th>SMBIOSBIOSVersion</th><th>Version</th><th>ReleaseDate</th><th>SerialNumber</th></tr></thead><tbody><tr><td>Dell Inc.</td><td>InsydeH2O Version 03.73.02A04</td><td>A04</td><td>DELL   - 1</td><td>/Date(1376870400000)/</td><td>48CTRX1</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">08</span>
+                <h2>GRAPHICS AND DISPLAY ADAPTERS</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>Name</th><th>VideoProcessor</th><th>DriverVersion</th><th>VideoModeDescription</th><th>CurrentHorizontalResolution</th><th>CurrentVerticalResolution</th><th>CurrentRefreshRate</th><th>AdapterRAM</th></tr></thead><tbody><tr><td>Intel(R) HD Graphics Family</td><td>Intel(R) HD Graphics Family</td><td>20.19.15.4531</td><td>1366 x 768 x 4294967296 colors</td><td>1366</td><td>768</td><td>60</td><td>1073741824</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">09</span>
+                <h2>WINDOWS INFORMATION</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>Caption</th><th>Version</th><th>BuildNumber</th><th>OSArchitecture</th><th>InstallDate</th><th>LastBootUpTime</th><th>WindowsDirectory</th><th>SystemDrive</th></tr></thead><tbody><tr><td>Microsoft Windows 10 Pro</td><td>10.0.19045</td><td>19045</td><td>64-bit</td><td>/Date(1794086465000)/</td><td>/Date(1797707191500)/</td><td>C:\Windows</td><td>C:</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">10</span>
+                <h2>PHYSICAL DISKS</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>Model</th><th>Manufacturer</th><th>InterfaceType</th><th>MediaType</th><th>Size</th><th>SerialNumber</th><th>Status</th></tr></thead><tbody><tr><td>HS-SSD-E100 128G</td><td>(Standard disk drives)</td><td>IDE</td><td>Fixed hard disk media</td><td>128034708480</td><td>30092331588</td><td>OK</td></tr><tr><td>HS-SSD-E100 256G</td><td>(Standard disk drives)</td><td>IDE</td><td>Fixed hard disk media</td><td>256052966400</td><td>30091876050</td><td>OK</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">11</span>
+                <h2>STORAGE PARTITIONS AND FREE SPACE</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>DeviceID</th><th>VolumeName</th><th>FileSystem</th><th>TotalGB</th><th>FreeGB</th></tr></thead><tbody><tr><td>C:</td><td>CCC</td><td>NTFS</td><td>237.94</td><td>18.91</td></tr><tr><td>D:</td><td>DDD</td><td>NTFS</td><td>119.24</td><td>32.58</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">12</span>
+                <h2>BATTERY INFORMATION</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>Name</th><th>Manufacturer</th><th>BatteryStatus</th><th>EstimatedChargeRemaining</th><th>DesignVoltage</th><th>Status</th></tr></thead><tbody><tr><td>DELL 4DMNG31N</td><td>N/A</td><td>2</td><td>92</td><td>12976</td><td>OK</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">13</span>
+                <h2>NETWORK ADAPTERS</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>Name</th><th>Manufacturer</th><th>MACAddress</th><th>Speed</th><th>NetEnabled</th></tr></thead><tbody><tr><td>Realtek PCIe FE Family Controller</td><td>Realtek</td><td>74:86:7A:46:AC:7D</td><td>100000000</td><td>Yes</td></tr><tr><td>Dell Wireless 1705 802.11b|g|n (2.4GHZ)</td><td>Qualcomm Atheros Communications Inc.</td><td>64:5A:04:93:22:42</td><td>9223372036854775807</td><td>No</td></tr><tr><td>Cloudflare WARP Interface Tunnel</td><td>WireGuard LLC</td><td>N/A</td><td>100000000000</td><td>Yes</td></tr><tr><td>VirtualBox Host-Only Ethernet Adapter</td><td>Oracle Corporation</td><td>0A:00:27:00:00:13</td><td>1000000000</td><td>Yes</td></tr></tbody></table></div>
+        </section>
+        
+        <section class="report-section">
+            <div class="section-heading">
+                <span class="section-number">14</span>
+                <h2>SYSTEM ARCHITECTURE AND ENVIRONMENT</h2>
+            </div>
+
+            <div class="table-container"><table><thead><tr><th>ComputerName</th><th>ProcessorArchitecture</th><th>ProcessorIdentifier</th><th>NumberOfProcessors</th><th>PowerShellVersion</th></tr></thead><tbody><tr><td>WIN-POQEJC831SG</td><td>AMD64</td><td>Intel64 Family 6 Model 69 Stepping 1, GenuineIntel</td><td>4</td><td>5.1.19041.4412</td></tr></tbody></table></div>
+        </section>
+        
+
+    <footer class="footer">
+        Laptop Diagnostics Tool |
+        Generated using Python and Windows CIM
+    </footer>
+
+</div>
+
+</body>
+</html>
